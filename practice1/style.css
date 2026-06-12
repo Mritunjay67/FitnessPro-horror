@@ -1,0 +1,345 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    
+}
+
+img{
+    max-width:100%;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style:none;
+}
+
+/* Navbar */
+header{
+    padding: 30px;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#links ul{
+    display: flex;
+    gap: 25px;
+}
+
+#links a{
+    font-family: "Creepster", system-ui;
+    color: red;
+    font-size: 28px;
+    letter-spacing: 2px;
+    padding: 10px 20px;
+    border: 1px solid darkred;
+    border-radius: 30px;
+    text-shadow: 0 2px 0 darkred;
+    transition: 0.3s;
+}
+
+#links a:hover{
+    background-color: red;
+    color: black;
+    box-shadow: 0 0 20px red;
+}
+
+#CTA{
+    margin-top: 10px;
+}
+
+/* Hero Section */
+.Hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+    gap: 50px;
+    background-color: black;
+}
+
+.hero-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.hero-text button{
+    margin-top: 20px;
+}
+
+/* Workout card */
+
+
+/* card Styling */
+.Fat-Card,
+.Strength-Card,
+.Cardio-Card{
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+/* Diet Section */
+.Diet-cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    
+}
+
+.Breakfast-card,
+.Lunch-card,
+.Dinner-card{
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.Contact{
+    padding: 50px;
+    
+    background: linear-gradient(
+        to bottom,
+        #300000,
+        #8b0000,
+        black
+    );
+
+    padding: 50px;
+}
+.Contact h2{
+    color: black;
+}
+
+.Contact form{
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 15px;
+    border: 2px solid darkred;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}
+input::placeholder,
+textarea::placeholder{
+    color:green;
+}
+input:focus,
+textarea:focus{
+    outline: none;
+    box-shadow: 0 0 15px red;
+    border-color: red;
+}
+
+.Contact button{
+    width: 250px;
+    margin: 20px auto;
+}
+
+footer{
+    text-align: center;
+    padding: 50px;
+
+     background: linear-gradient(
+        to bottom,
+        #300000,
+        #8b0000,
+        black
+    );
+    padding: 50px;
+}
+
+@media(max-width: 768px){
+
+    .Hero{
+        flex-direction: column;
+    }
+
+    .workouts-cards{
+        grid-template-columns: 1fr;
+    }
+
+    .Diet-cards{
+        grid-template-columns: 1fr;
+    }
+
+    nav{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #links ul{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
+i{
+    color: green
+}
+h1, h2, h3{
+    color: whitesmoke;
+   font-family: "Creepster", system-ui;
+   font-weight: 400;
+   font-style: normal;
+   letter-spacing: 3px;
+   font-size: 40px
+}
+
+
+p{
+   color: darkgreen;
+   font-family: "Creepster", system-ui;
+   font-weight: 400;
+   font-style: normal;
+   font-size: 25px;
+   transition: all 0.3s ease;
+}
+p:hover{
+    transform: scale(1.05);
+    color: rgb(8, 191, 8);
+    text-shadow: 0 0 5px green,
+                 0 0 10px green,
+                 0 0 20px green,
+                 0 0 40px darkgreen,
+                 0 0 80px  darkgreen;
+}
+
+.Workouts{
+    padding: 50px;
+}
+
+.Workouts h2{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.workout-cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.Diet{
+    padding: 50px;
+}
+
+.Diet h2{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.Workouts{
+    background-color: #000000e1;
+}
+
+.Diet{
+    background-color: black;
+}
+
+h2{
+    color: red;
+    letter-spacing: 3px;
+    text-shadow: 0px 3px 0px darkred;
+    font-size: 150px;
+    transition: all 0.3s ease;
+}
+
+h2:hover{
+    transform: scale(1.05);
+    color: #ff4444;
+    text-shadow: 0 0 5px red,
+                 0 0 10px red,
+                 0 0 20px red,
+                 0 0 40px darkred
+                 0 0 80px darkred;
+}
+h3{
+    color: red;
+    letter-spacing: 3px;
+    text-shadow: 0px 3px 0px darkred;
+    font-size: 50px;
+    transition: all 0.3s ease;
+}
+
+h3:hover{
+    transform: scale(1.05);
+    color: #ff4444;
+    text-shadow: 0 0 5px red,
+                 0 0 10px red,
+                 0 0 20px red,
+                 0 0 40px darkred
+                 0 0 80px darkred;
+}
+button{
+    background-color: darkred;
+    color: darkblack;
+    border: none;
+    padding: 12px 25px;
+    font-family: "Creepster", system-ui;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 40px;
+    
+}
+
+button:hover{
+    background-color: red;
+    transition: 0.3s;
+    box-shadow: 0 0 20px red;
+    
+}
+h1{
+    transition: all 0.3s ease;
+}
+
+h1:hover{
+    transform: scale(1.05);
+    color: #ff4444;
+    text-shadow: 0 0 5px red,
+                 0 0 10px red,
+                 0 0 20px red,
+                 0 0 40px darkred
+                 0 0 80px darkred;
+}
+
+.webname{
+    font-size: 200%;
+    color: rgb(184, 0, 0);
+    font-family: "Creepster", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 200px;
+    letter-spacing: 3px;
+}
